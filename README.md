@@ -1,27 +1,33 @@
-# Hi, I'm Adomas (Alex) Venslovas
+# Alex Cipher — smart contract security
 
-Smart contract security researcher from Kaunas, Lithuania. I audit DeFi protocols — mostly vaults — for the bugs that leak or miscount funds before they go live. Paid audits, a Code4rena finding, and a few responsible disclosures so far.
+Smart contract security researcher in Kaunas, focused on **DeFi vaults (ERC-4626)** and the systems built on them. I go after the **economic and money-flow flaws that drain audited protocols** — the bugs that pass a code review but break when you follow the money.
 
-## What I've done
+🔎 **Open to vault & DeFi security work** — audits, scoped economic/mechanism reviews, and Foundry test-suite / invariant development.
 
-- Critical-severity finding on BulkSender, plus paid audits for KoinArcade and BulkSender
-- Medium-severity finding on [Code4rena](https://code4rena.com/@Alex_Cipher) (Megapot)
-- Responsible disclosures to Ronin-ecosystem projects (Fableborne, Apeiron, MoTZ)
+## Featured — ERC-4626 vault audit walkthrough
+**[Walkthrough of auditing a custom ERC-4626 vault](https://github.com/d4rk-source/Walkthrough-of-auditing-a-custom-ERC-4626-vault)** — a full teardown of a vault I'd never seen: threat model, money-flow map, manual review, a Foundry PoC for every finding, and the audit report. It's how I actually work through a vault, start to finish.
 
-## Work
+## How I work
+I follow the money. Most protocols that get drained were audited first — the code passed, but the economics didn't. I trace how funds move through a protocol, where the accounting can be bent, and how a design choice turns into someone's payday. Manual review, invariant and fuzz testing, and exploit PoCs — mostly in Foundry.
 
-**[Never-Poor-Again](https://github.com/d4rk-source/Never-Poor-Again)** — a deliberately vulnerable DeFi protocol with a Foundry exploit suite. Audit, exploit, report, fix.
+## Track record
+- **Critical** finding — BulkSender
+- **Medium** finding — Megapot (Code4rena)
+- Private audits — KoinArcade, BulkSender
+- Responsible disclosures — Fableborne, Apeiron, MoTZ (Ronin ecosystem)
 
-Other builds: [Two-Chain-Bridge-Lab](https://github.com/d4rk-source/Two-Chain-Bridge-Lab) (cross-chain messaging), [DiceFate](https://github.com/d4rk-source/DiceFate) and [StakeKarting](https://github.com/d4rk-source/StakeKarting) (on-chain games). I've built protocols, not just audited them — it helps me read code the way the people who wrote it did.
-
-Vault teardowns and audit write-ups are coming — I'll post them here as I publish.
+## Projects
+- **Never-Poor-Again** — deliberately vulnerable DeFi protocol with a full Foundry exploit suite (public CTF)
+- **Two-Chain-Bridge-Lab** — cross-chain token bridging lab
+- **DiceFate**, **StakeKarting** — on-chain games (Solidity)
 
 ## Tools
+Solidity · Foundry · Python · Bash · Slither · Arch Linux
 
-Solidity · Foundry · Python · Bash · Linux (Arch) · my own Solidity multi-scanner
+## Reach me
+- Site — [alexcipher.xyz](https://alexcipher.xyz)
+- Code4rena — [@Alex_Cipher](https://code4rena.com/@Alex_Cipher)
+- X — [@_AlexCipher](https://x.com/_AlexCipher)
+- Email — adamas.vensl@gmail.com
 
-## Contact
-
-[alexcipher.xyz](https://alexcipher.xyz/) · [Code4rena](https://code4rena.com/@Alex_Cipher) · [X](https://x.com/_AlexCipher) · [Email](mailto:adamas.vensl@gmail.com)
-
-Available for vault and DeFi smart contract reviews — send me the scope and I'll get back to you.
+Got a vault or a protocol with real money logic? If you want someone who'll actually chase how it breaks, reach out.
